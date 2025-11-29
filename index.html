@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 happy birthday eve 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="flowers"></div>
+        <div class="hearts"></div>
+    </div>
+    
+    <div class="container">
+        <div class="birthday-card">
+            <div class="card-header">
+                <div id="headerImageContainer" class="header-image-container"></div>
+                <h1 class="main-title">Happy Birthday</h1>
+                <p class="subtitle">Happy Birthday To Eve ! 🎉</p>
+            </div>
+            
+            <div class="card-content">
+                <div class="section">
+                    <div id="messageInput" class="message-box"></div>
+                </div>
+            </div>
+            <div class="section">
+                <audio id="audioPlayer" src="./WWJ -  Happy Birthday.mp3"></audio>
+                <div class="custom-audio-player">
+                    <button id="playPauseBtn" class="audio-btn play-pause-btn">
+                        <span class="play-icon">▶</span>
+                        <span class="pause-icon" style="display: none;">⏸</span>
+                    </button>
+                    <div class="audio-info">
+                        <div class="time-display">
+                            <span id="currentTime">0:00</span>
+                            <span>/</span>
+                            <span id="totalTime">0:00</span>
+                        </div>
+                        <div class="progress-container">
+                            <div id="audioProgress" class="audio-progress"></div>
+                            <input type="range" id="progressBar" class="progress-slider" min="0" max="100" value="0">
+                        </div>
+                        <div class="volume-controls">
+                            <button id="volumeDownBtn" class="audio-btn volume-btn">🔉</button>
+                            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="100">
+                            <button id="volumeUpBtn" class="audio-btn volume-btn">🔊</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="confetti-container"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
